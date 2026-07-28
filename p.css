@@ -1,28 +1,40 @@
 p{
-    color : white;
-
+color : white;
 }
 body{
-    background-color:rgb(25, 25, 25);
-    font-weight: bold;
-    font-size:30px;
-    font-family: Arial;
+background-color:rgb(25, 25, 25);
+font-weight: bold;
+font-size:30px;
+font-family: Arial;
 }
+
 .buttons{
-    border-width: 3px;
-    border-style: solid;
-    border-color:white;
-    background-color:rgb(25, 25, 25) ;
-    height:50px;
-    width: 50px;
-    padding:30px;
-    border-radius: 70px;
-    cursor: pointer;
+border-width: 3px;
+border-style: solid;
+border-color:white;
+background-color:rgb(25, 25, 25) ;
+height:50px;
+width: 50px;
+padding:30px;
+border-radius: 70px;
+cursor: pointer;
 }
 .buttons:hover{
-    border-style:double;
+border-style:double;
 }
+
 #reset-score{
-    margin-top:20px;
-    padding:9px 9px 6px 6px;
+margin-top:20px;
+padding:9px 9px 6px 6px;
+}
+
+.moveicone{
+border-width: 0px;
+background-color:rgb(25, 25, 25) ;
+height:50px;
+width: 50px;
+padding-bottom: 0px;
+border-radius: 70px;
+cursor: pointer;   
+margin-left: 0px;         
 }
